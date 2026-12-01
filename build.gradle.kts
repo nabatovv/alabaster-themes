@@ -60,9 +60,7 @@ dependencies {
         bundledPlugins("org.jetbrains.kotlin", "com.intellij.java", "com.intellij.modules.jcef")
         plugins(
             "com.cursiveclojure.cursive:2026.4.1-263",
-            "com.jetbrains.php:263.7307.200",
             "JavaScript:263.7307.200",
-            "org.intellij.scala:2026.3.26",
             "org.jetbrains.plugins.go:263.7307.200",
             "PsiViewer:2026.2"
         )

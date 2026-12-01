@@ -28,15 +28,11 @@
     </depends>
     <depends
             optional="true"
-            config-file="withPHP.xml">com.jetbrains.php
-    </depends>
-    <depends
-            optional="true"
             config-file="withKotlin.xml">org.jetbrains.kotlin
     </depends>
     <depends
             optional="true"
-            config-file="withScala.xml">org.intellij.scala
+            config-file="withReason.xml">reasonml
     </depends>
     <depends
             optional="true"

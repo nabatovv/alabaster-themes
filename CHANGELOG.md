@@ -4,6 +4,17 @@
 
 ## [Unreleased]
 
+## [1.0.108]
+
+- Re-published the OCaml/ReasonML and green-type changes with the plugin-verifier fixes: the shared annotator is platform-only, optional PHP/Scala class references are gone, and Clojure is no longer required at annotator startup
+
+## [1.0.107]
+
+- OCaml and ReasonML highlighting through the ReasonML plugin's PSI (OCaml, Reason, ReScript and OCamlP4)
+- Green type highlighting is consistent across Java, Kotlin, Scala, TypeScript, Go, Rust and OCaml/ReasonML
+- Alabaster rationale audit: keywords and class names stay default text; strings, numeric/constant values, comments and function declarations keep their minimal Alabaster colours
+- Plugin verifier compatibility: the shared annotator is platform-only and no longer references optional PHP/Scala classes; the Clojure startup dependency is removed
+
 ## [1.0.106]
 
 - Settings page that lets you change the editor colours of the Alabaster, Alabaster BG and Alabaster Dark colour schemes; the values are persisted and reapplied on startup
@@ -211,7 +222,9 @@
 
 - Python improved
 
-[Unreleased]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.106...HEAD
+[Unreleased]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.108...HEAD
+[1.0.108]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.107...v1.0.108
+[1.0.107]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.106...v1.0.107
 [1.0.106]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.105...v1.0.106
 [1.0.105]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.104...v1.0.105
 [1.0.104]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.103...v1.0.104

@@ -83,7 +83,7 @@
     </option>
     <option name="DEFAULT_CLASS_REFERENCE">
       <value>
-        <option name="FOREGROUND" value="a9b7c6" />
+        <option name="FOREGROUND" value="507874" />
       </value>
     </option>
     <option name="DEFAULT_COMMA">
@@ -282,7 +282,9 @@
       <value />
     </option>
     <option name="JS.TYPE_ALIAS">
-      <value />
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
     </option>
     <option name="JS.VARIABLE_DEFINITION">
       <value>
@@ -586,12 +588,54 @@
       </value>
     </option>
     <option name="TS.INTERFACE">
-      <value />
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
     </option>
     <option name="TS.TYPE_GUARD">
       <value />
     </option>
     <option name="Scala Type parameter">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="REASONML_MODULE_NAME">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="REASONML_TYPE_ARGUMENT">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="REASONML_VARIANT_NAME">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="TYPE_ARGUMENT">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="GO_TYPE">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="GO_TYPE_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="GO_BUILTIN_TYPE_REFERENCE">
+      <value>
+        <option name="FOREGROUND" value="507874" />
+      </value>
+    </option>
+    <option name="org.rust.TYPE_REFERENCE">
       <value>
         <option name="FOREGROUND" value="507874" />
       </value>

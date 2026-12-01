@@ -1,0 +1,16 @@
+<idea-plugin>
+    <extensions defaultExtensionNs="com.intellij">
+        <annotator
+                language="OCaml"
+                implementationClass="com.vlnabatov.alabaster.extensions.annotation.ReasonAnnotator"/>
+        <annotator
+                language="Reason"
+                implementationClass="com.vlnabatov.alabaster.extensions.annotation.ReasonAnnotator"/>
+        <annotator
+                language="Rescript"
+                implementationClass="com.vlnabatov.alabaster.extensions.annotation.ReasonAnnotator"/>
+        <annotator
+                language="OCamlP4"
+                implementationClass="com.vlnabatov.alabaster.extensions.annotation.ReasonAnnotator"/>
+    </extensions>
+</idea-plugin>
