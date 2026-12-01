@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+## [1.0.109]
+
+- Full-syntax OCaml and ReasonML sample files (`sample.ml`, `sample.re`)
+
 ## [1.0.108]
 
 - Re-published the OCaml/ReasonML and green-type changes with the plugin-verifier fixes: the shared annotator is platform-only, optional PHP/Scala class references are gone, and Clojure is no longer required at annotator startup
@@ -222,7 +226,8 @@
 
 - Python improved
 
-[Unreleased]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.108...HEAD
+[Unreleased]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.109...HEAD
+[1.0.109]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.108...v1.0.109
 [1.0.108]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.107...v1.0.108
 [1.0.107]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.106...v1.0.107
 [1.0.106]: https://github.com/nabatovv/alabaster-themes/compare/v1.0.105...v1.0.106
